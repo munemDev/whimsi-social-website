@@ -2,7 +2,7 @@
    Header / navigation
    ========================================================================== */
 .site-header { position: sticky; top: 0; z-index: 100; background: var(--c-primary); color: var(--c-white); transition: box-shadow var(--dur), transform var(--dur) var(--ease-out); }
-.site-header.is-scrolled { box-shadow: 0 4px 0 color-mix(in srgb, var(--c-ink) 18%, transparent); }
+.site-header.is-scrolled { box-shadow: none; }
 .site-header__inner { display: flex; align-items: center; gap: 24px; min-height: var(--header-h); }
 .site-header__logo { flex: 0 0 auto; display: block; }
 .logo--primary { width: clamp(84px, 6rem + 3vw, 140px); height: auto; }

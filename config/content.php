@@ -25,7 +25,7 @@ return [
 
     'home' => [
         'hero' => [
-            'title' => 'The Social Media Agency That Shows Up for Your Community',
+            'title' => 'The Social-First Agency That Builds Communities',
             'kicker' => 'We make brands worth following. Your people make them worth talking about.',
             'keyword_lead' => 'Social is',
             'keywords' => [
@@ -73,7 +73,7 @@ return [
 
         'bento' => [
             'stats' => [
-                ['prefix' => '~', 'value' => 250, 'suffix' => 'M+', 'label' => 'people reached across client channels', 'placeholder' => true],
+                ['prefix' => '~', 'value' => 50, 'suffix' => 'M+', 'label' => 'people reached across client channels', 'placeholder' => true],
                 ['prefix' => '~', 'value' => 2400, 'suffix' => '+', 'label' => 'pieces of content produced each year', 'placeholder' => true, 'counter' => true],
             ],
             'recognition' => [

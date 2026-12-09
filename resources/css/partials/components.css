@@ -207,7 +207,7 @@
 .case-card__go { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--go-bg); color: var(--c-ink); transition: transform var(--dur) var(--ease-out); }
 .case-card--light .case-card__go { color: var(--c-white); }
 .case-card:hover .case-card__go { transform: rotate(45deg); }
-.case-card__concept { position: absolute; right: 14px; top: 64px; margin: 0; }
+.case-card__concept { position: relative; align-self: flex-start; order: -1; margin: 0 0 10px; }
 
 /* Results / platform -------------------------------------------------------- */
 .result-card { padding: 22px; background: var(--c-accent); color: var(--c-ink); border: 2px solid var(--c-ink); border-radius: var(--radius-sm); box-shadow: var(--shadow); min-height: 220px; display: flex; flex-direction: column; }
