@@ -106,7 +106,7 @@
 @media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } .marquee { overflow-x: auto; } }
 
 .marquee-band { background: var(--c-tint-1); color: var(--c-primary-deep); padding-block: 14px; }
-.marquee--words .marquee__item { font: 800 clamp(1.25rem, 1rem + .6vw, 1.5rem)/1.6 var(--ff-display); letter-spacing: -.02em; text-transform: uppercase; }
+.marquee--words .marquee__item { font: 800 clamp(1.25rem, 1rem + .6vw, 1.5rem)/1.6 var(--ff-display); letter-spacing: var(--ls-display); text-transform: uppercase; }
 .marquee--words .marquee__sep { color: var(--c-primary-soft); }
 
 /* FAQ accordion ------------------------------------------------------------ */
@@ -118,7 +118,7 @@
 .faq__q button {
     display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; text-align: left;
     padding: clamp(18px, 1.6vw, 26px) clamp(20px, 2.4vw, 33px); background: none; border: 0;
-    font: 700 clamp(1.125rem, 1rem + .5vw, 1.5rem)/1.3 var(--ff-display); letter-spacing: -.01em;
+    font: 700 clamp(1.125rem, 1rem + .5vw, 1.5rem)/1.3 var(--ff-display); letter-spacing: var(--ls-display);
 }
 .faq__icon { position: relative; flex: 0 0 18px; height: 18px; color: var(--c-primary); }
 .faq__icon::before, .faq__icon::after { content: ''; position: absolute; inset: 50% 0 auto; height: 2px; margin-top: -1px; background: currentColor; transition: transform var(--dur) var(--ease-out); }
@@ -167,7 +167,7 @@
 .hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form__status { padding: 14px 16px; border-radius: 10px; background: #fdecea; color: var(--c-danger); font-weight: 600; border: 2px solid var(--c-danger); }
 .form-status { padding: clamp(10px, 2vw, 24px) 0; }
-.form-status h3 { font: 800 var(--fs-h2-sm)/1.05 var(--ff-display); letter-spacing: -.03em; color: var(--c-primary-deep); margin-bottom: 12px; }
+.form-status h3 { font: 800 var(--fs-h2-sm)/1.05 var(--ff-display); letter-spacing: var(--ls-display); color: var(--c-primary-deep); margin-bottom: 12px; }
 
 /* Contact cards ------------------------------------------------------------ */
 .contact-cards { display: grid; gap: 16px; }
@@ -198,7 +198,7 @@
 .case-card__bg.media--placeholder { opacity: .22; }
 .case-card__bg .media__ph-label { display: none; }
 .case-card__tag { position: relative; align-self: flex-start; padding: 4px 14px; border-radius: var(--radius-pill); background: var(--tag-bg); color: var(--tag-fg); font-weight: 700; font-size: .9375rem; letter-spacing: .15em; text-transform: uppercase; }
-.case-card__metric { position: relative; margin-top: auto; font: 700 var(--fs-metric)/1 var(--ff-display); letter-spacing: -.04em; text-wrap: balance; }
+.case-card__metric { position: relative; margin-top: auto; font: 700 var(--fs-metric)/1 var(--ff-display); letter-spacing: var(--ls-display); text-wrap: balance; }
 .case-card__metric span { display: block; }
 .case-card__foot { position: relative; display: flex; align-items: center; justify-content: space-between; margin-top: 26px; }
 .case-card__logo { display: grid; place-items: center; width: 80px; height: 80px; padding: 6px; border-radius: 8px; background: var(--c-white); overflow: hidden; }

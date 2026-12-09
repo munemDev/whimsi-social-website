@@ -1,6 +1,5 @@
-/* Fonts: OFL-licensed, self-hosted via @fontsource (never from the reference site). */
-@import '@fontsource-variable/syne/index.css';
-@import '@fontsource-variable/hanken-grotesk/index.css';
+/* Fonts: MD Nichrome (display) + Neue Montreal (body), self-hosted from the owner's own site.
+   NOTE: MD Nichrome here is the Mass-Driver TRIAL build (71 glyphs) - buy a web licence before launch. */
 
 @import './partials/tokens.css';
 @import './partials/base.css';
@@ -8,3 +7,8 @@
 @import './partials/layout.css';
 @import './partials/home.css';
 @import './partials/pages.css';
+
+@font-face { font-family: 'MD Nichrome'; src: url('/assets/fonts/MDNichrome-Bold.woff2') format('woff2'); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: 'MD Nichrome'; src: url('/assets/fonts/MDNichrome-Dark.woff2') format('woff2'); font-weight: 900; font-display: swap; }
+@font-face { font-family: 'Neue Montreal'; src: url('/assets/fonts/NeueMontreal-Regular.woff2') format('woff2'); font-weight: 300 400; font-display: swap; }
+@font-face { font-family: 'Neue Montreal'; src: url('/assets/fonts/NeueMontreal-Medium.woff2') format('woff2'); font-weight: 500 900; font-display: swap; }
