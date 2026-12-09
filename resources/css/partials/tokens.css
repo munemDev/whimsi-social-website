@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Design tokens
+   Colour values come from config/brand.php (injected as --brand-* in the
+   layout <head>). Fallbacks below only apply if that injection is missing.
+   Components must use the semantic --c-* tokens, never raw hex values.
+   ========================================================================== */
+:root {
+    /* Semantic colour tokens */
+    --c-primary: var(--brand-primary, #413C92);
+    --c-primary-deep: var(--brand-primary-deep, #292872);
+    --c-primary-mid: var(--brand-primary-mid, #5B4DAB);
+    --c-primary-soft: var(--brand-primary-soft, #897BD8);
+    --c-secondary: var(--brand-secondary, #A699EF);
+    --c-tint-1: var(--brand-tint-1, #C2B9F4);
+    --c-tint-2: var(--brand-tint-2, #D7D1FA);
+    --c-tint-3: var(--brand-tint-3, #E4DFFF);
+    --c-accent: var(--brand-accent, #90EA00);
+    --c-highlight: var(--brand-highlight, #F0FF3D);
+    --c-ink: var(--brand-ink, #1D1B1C);
+    --c-paper: var(--brand-paper, #F4F4F4);
+    --c-white: var(--brand-white, #FFFFFF);
+    --c-danger: var(--brand-danger, #C62828);
+
+    --c-text: var(--c-ink);
+    --c-text-inverse: var(--c-white);
+    --c-text-brand: var(--c-primary);
+    --c-text-brand-deep: var(--c-primary-deep);
+    --c-border: var(--c-ink);
+    --c-btn-bg: var(--c-accent);
+    --c-btn-text: var(--c-ink);
+    --c-btn-secondary-bg: var(--c-secondary);
+    --c-overlay: color-mix(in srgb, var(--c-primary-deep) 78%, transparent);
+    --c-focus: var(--c-accent);
+
+    /* Typography */
+    --ff-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', 'Arial Narrow', sans-serif;
+    --ff-body: 'Red Hat Display Variable', 'Red Hat Display', system-ui, sans-serif;
+
+    --fs-body: 1rem;                                            /* 16 */
+    --fs-body-lg: clamp(1.0625rem, 1rem + .3vw, 1.25rem);       /* 17–20 */
+    --fs-eyebrow: clamp(.8125rem, .76rem + .2vw, 1rem);         /* 13–16 */
+    --fs-btn: clamp(1rem, .95rem + .2vw, 1.125rem);             /* 16–18 */
+    --fs-h4: clamp(1.25rem, 1.1rem + .5vw, 1.5625rem);          /* 20–25 */
+    --fs-h3: clamp(1.375rem, 1.05rem + 1.1vw, 1.953rem);        /* 22–31 */
+    --fs-h2-sm: clamp(1.75rem, 1.2rem + 1.9vw, 2.44rem);        /* 28–39 */
+    --fs-h1-hero: clamp(2rem, 1.25rem + 2.5vw, 3.05rem);        /* 32–49 */
+    --fs-metric: clamp(2.25rem, 1.55rem + 2vw, 2.88rem);        /* 36–46 */
+    --fs-display: clamp(2.5rem, 1.35rem + 4.4vw, 5.3125rem);    /* 40–85 */
+    --fs-mega: clamp(2.75rem, 1.3rem + 5vw, 5.625rem);          /* 44–90 */
+    --fs-stat: clamp(3.5rem, 2rem + 5vw, 6.25rem);              /* 56–100 */
+    --fs-shout: clamp(3.5rem, 1.6rem + 7vw, 8rem);              /* 56–128 */
+
+    --ls-display: -.04em;
+    --ls-eyebrow: .15em;
+    --lh-display: 1;
+    --lh-body: 1.65;
+
+    /* Layout */
+    --container: 1310px;
+    --container-wide: 1400px;
+    --container-narrow: 900px;
+    --gutter: clamp(20px, 4.5vw, 65px);
+    --header-h: clamp(72px, 5rem + 2.5vw, 119px);
+    --section-y: clamp(64px, 4rem + 3.5vw, 120px);
+
+    /* Shape */
+    --radius-sm: 10px;
+    --radius: 20px;
+    --radius-lg: 28px;
+    --radius-pill: 999px;
+    --border-w: 3px;
+
+    /* Hard offset shadows (signature treatment) */
+    --shadow-sm: 3px 3px 0 var(--c-ink);
+    --shadow: 5px 5px 0 var(--c-ink);
+    --shadow-lg: 8px 8px 0 var(--c-ink);
+    --tshadow: 4px 4px 0 var(--c-ink);
+    --tshadow-lg: 6px 6px 0 var(--c-ink);
+
+    /* Motion */
+    --ease-out: cubic-bezier(.16, 1, .3, 1);
+    --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+    --dur-fast: .2s;
+    --dur: .35s;
+    --dur-slow: .8s;
+}
