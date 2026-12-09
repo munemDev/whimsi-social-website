@@ -25,7 +25,7 @@
     --c-text-inverse: var(--c-white);
     --c-text-brand: var(--c-primary);
     --c-text-brand-deep: var(--c-primary-deep);
-    --c-border: var(--c-ink);
+    --c-border: color-mix(in srgb, var(--c-primary-deep) 16%, transparent);
     --c-btn-bg: var(--c-accent);
     --c-btn-text: var(--c-ink);
     --c-btn-secondary-bg: var(--c-secondary);
@@ -64,18 +64,18 @@
     --section-y: clamp(64px, 4rem + 3.5vw, 120px);
 
     /* Shape */
-    --radius-sm: 6px;
-    --radius: 12px;
-    --radius-lg: 18px;
+    --radius-sm: 8px;
+    --radius: 14px;
+    --radius-lg: 20px;
     --radius-pill: 8px; /* buttons, chips, tabs: squared-off, not pills */
-    --border-w: 3px;
+    --border-w: 1px;
 
-    /* Hard offset shadows (signature treatment) */
-    --shadow-sm: 3px 3px 0 var(--c-ink);
-    --shadow: 4px 4px 0 var(--c-ink);
-    --shadow-lg: 6px 6px 0 var(--c-ink);
-    --tshadow: 4px 4px 0 var(--c-ink);
-    --tshadow-lg: 6px 6px 0 var(--c-ink);
+    /* Soft shadows (flat look) */
+    --shadow-sm: 0 2px 8px color-mix(in srgb, var(--c-primary-deep) 8%, transparent);
+    --shadow: 0 4px 14px color-mix(in srgb, var(--c-primary-deep) 10%, transparent);
+    --shadow-lg: 0 6px 20px color-mix(in srgb, var(--c-primary-deep) 12%, transparent);
+    --tshadow: none;
+    --tshadow-lg: none;
 
     /* Motion */
     --ease-out: cubic-bezier(.16, 1, .3, 1);
