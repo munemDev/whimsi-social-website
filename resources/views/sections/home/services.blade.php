@@ -26,9 +26,9 @@
                                 <h4 class="svc-acc__tagline">{{ $svc->tagline }}</h4>
                                 <p>{{ str($svc->summary)->before("\n") }}</p>
                                 <ul class="tags" role="list">@foreach ($svc->deliverables ?? [] as $d)<li>{{ $d }}</li>@endforeach</ul>
-                                <x-text-link :href="route('services.show', $svc)">Explore {{ str($svc->nav_title)->replace(['Social Media ', 'Marketing'], '')->trim() }}</x-text-link>
+                                <x-text-link :href="route('services.show', $svc)">Dive into {{ $svc->nav_title }}</x-text-link>
                             </div>
-                            <div class="svc-acc__art"><x-media :src="$svc->card_image" width="800" height="1015" :alt="$svc->short_title.' illustration'" /></div>
+                            <div class="svc-acc__art"><x-media :src="$svc->card_image" width="800" height="1015" :alt="$svc->short_title.' service illustration'" /></div>
                         </div>
                     </div>
                 </div>

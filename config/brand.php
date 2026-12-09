@@ -17,8 +17,8 @@ return [
 
     'name' => env('BRAND_NAME', 'Whimsi Social'),
     'short_name' => env('BRAND_SHORT_NAME', 'Whimsi'),
-    'tagline' => 'The community-first social media agency',
-    'footer_blurb' => 'A social media agency for brands that would rather be part of the conversation than shout over it.',
+    'tagline' => 'The social media agency that turns followers into fan clubs',
+    'footer_blurb' => 'A playful, people-first social media agency for brands that want fans, not just followers.',
     'founded' => env('BRAND_FOUNDED'), // e.g. 2019 — leave null until confirmed
 
     'is_temporary' => (bool) env('BRAND_IS_TEMPORARY', true),

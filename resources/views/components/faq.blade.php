@@ -1,4 +1,4 @@
-@props(['items', 'eyebrow' => 'FAQ', 'title' => 'Questions, answered', 'tone' => 'tint', 'id' => 'faq'])
+@props(['items', 'eyebrow' => 'Good questions', 'title' => 'Things people ask us', 'tone' => 'tint', 'id' => 'faq'])
 @if ($items->isNotEmpty())
 <section {{ $attributes->merge(['class' => 'faq section section--'.$tone]) }} id="{{ $id }}" aria-labelledby="{{ $id }}-title">
     <div class="container container--faq">

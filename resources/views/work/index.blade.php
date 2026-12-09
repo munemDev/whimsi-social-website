@@ -2,9 +2,9 @@
 @section('body_class', 'page-work')
 @section('content')
 <x-page-hero tone="deep" align="center" class="work-hero">
-    <x-eyebrow tone="accent">Our feed</x-eyebrow>
-    <h1 class="page-hero__title">The work behind the <span class="hl-shadow">community</span></h1>
-    <p class="page-hero__lede">How we think about the problem, what we build and what we measure. Projects marked “Concept” are illustrative programs; their numbers are targets, not reported results.</p>
+    <x-eyebrow tone="accent">Social media case studies</x-eyebrow>
+    <h1 class="page-hero__title">Ideas that got people <span class="hl-shadow">talking</span></h1>
+    <p class="page-hero__lede">How we size up the problem, what we make and how we measure it. Projects marked “Concept” are illustrative programs; their numbers are targets, not reported results.</p>
 </x-page-hero>
 
 <div class="work-feed" data-work-feed>
@@ -28,11 +28,11 @@
                             @foreach ($study->results as $r)<li class="chip"><strong>{{ $r['value'] }}</strong> {{ $r['label'] }}</li>@endforeach
                         </ul>
                     @endif
-                    <x-button :href="route('work.show', $study)" variant="primary" icon="arrow-right">Read the project</x-button>
+                    <x-button :href="route('work.show', $study)" variant="primary" icon="arrow-right">Dig into the project</x-button>
                 </div>
                 <div class="work-item__phone">
                     <div class="phone">
-                        <x-media :src="$study->video_poster" width="720" height="1280" :alt="$study->client_name.' feed preview'" label="phone mockup" />
+                        <x-media :src="$study->video_poster" width="720" height="1280" :alt="$study->client_name.' social feed shown on a phone'" label="phone mockup" />
                     </div>
                 </div>
             </div>

@@ -12,7 +12,7 @@
                         <h3>{{ $step['title'] }}</h3>
                         <p>{{ $step['body'] }}</p>
                     </div>
-                    <div class="stack__art"><x-media :src="$step['image']" width="1000" height="760" alt="" /></div>
+                    <div class="stack__art"><x-media :src="$step['image']" width="1000" height="760" :alt="'Step '.($i + 1).': '.$step['title']" /></div>
                 </li>
             @endforeach
         </ol>

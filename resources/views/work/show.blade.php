@@ -13,7 +13,7 @@
                 <ul class="tags tags--light" role="list">@foreach ($services as $s)<li><a href="{{ route('services.show', $s) }}">{{ $s->nav_title }}</a></li>@endforeach</ul>
             @endif
         </div>
-        <div class="case-hero__art"><x-media :src="$study->hero_image" width="1200" height="900" alt="" loading="eager" fetchpriority="high" /></div>
+        <div class="case-hero__art"><x-media :src="$study->hero_image" width="1200" height="900" :alt="$study->client_name.' social media campaign key visual'" loading="eager" fetchpriority="high" /></div>
     </div>
 </section>
 
@@ -60,11 +60,11 @@
 @if ($related->isNotEmpty())
 <section class="case-related section section--white">
     <div class="container">
-        <h2 class="display">More from the feed</h2>
+        <h2 class="display">Keep exploring</h2>
         <div class="related-grid">
             @foreach ($related as $i => $r)<x-case-card :study="$r" :index="$i" />@endforeach
         </div>
-        <div class="center-cta"><x-button :href="route('work.index')" variant="secondary">See all work</x-button></div>
+        <div class="center-cta"><x-button :href="route('work.index')" variant="secondary">Browse all projects</x-button></div>
     </div>
 </section>
 @endif

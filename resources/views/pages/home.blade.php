@@ -8,6 +8,7 @@
     @include('sections.home.services')
     <x-marquee :items="content('home.marquee')" class="marquee-band" />
     @include('sections.home.feed')
+    @include('sections.home.posts')
     @include('sections.home.testimonials')
     @include('sections.home.help')
     <x-faq :items="$faqs" :eyebrow="content('home.faq.eyebrow')" :title="content('home.faq.title')" tone="tint" />

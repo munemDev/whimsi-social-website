@@ -15,7 +15,7 @@
             <div class="video-frame" data-video>
                 @if ($hasVideo)
                     <video class="video-frame__video" autoplay muted loop playsinline preload="metadata"
-                           @if($hasPoster) poster="{{ asset($poster) }}" @endif data-video-el aria-label="{{ brand('name') }} showreel">
+                           @if($hasPoster) poster="{{ asset($poster) }}" @endif data-video-el aria-label="{{ brand('name') }} showreel: highlights of social media content and community campaigns">
                         @if (is_file(public_path($videoMobile)))<source src="{{ asset($videoMobile) }}" type="video/mp4" media="(max-width: 767px)">@endif
                         @if (is_file(public_path($videoWebm)))<source src="{{ asset($videoWebm) }}" type="video/webm">@endif
                         <source src="{{ asset($videoMp4) }}" type="video/mp4">
@@ -29,7 +29,7 @@
                         </button>
                     </div>
                 @else
-                    <x-media :src="$poster" width="1920" height="1080" alt="{{ brand('name') }} showreel poster" loading="eager" fetchpriority="high" label="HERO-SHOWREEL · poster / video pending" />
+                    <x-media :src="$poster" width="1920" height="1080" alt="{{ brand('name') }} showreel: highlights of social media content and community campaigns" loading="eager" fetchpriority="high" label="HERO-SHOWREEL · poster / video pending" />
                 @endif
             </div>
             <div class="hero__socials">

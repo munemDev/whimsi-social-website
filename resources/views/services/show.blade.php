@@ -5,7 +5,7 @@
     <div class="container svc-hero__grid">
         <div>
             <h1 class="svc-hero__title">{{ $service->title }}</h1>
-            <div class="svc-hero__icon"><x-media :src="$service->illustration" width="400" height="400" alt="" fit="contain" label="icon" /></div>
+            <div class="svc-hero__icon"><x-media :src="$service->illustration" width="400" height="400" :alt="$service->nav_title.' icon'" fit="contain" label="icon" /></div>
         </div>
         <div class="svc-hero__copy">
             <p class="svc-hero__tagline">{{ $service->tagline }}</p>

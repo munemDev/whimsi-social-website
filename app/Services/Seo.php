@@ -73,6 +73,8 @@ class Seo
             '@id' => url('/').'#organization',
             'name' => $brand['name'],
             'url' => url('/'),
+            'description' => config('seo.default_description'),
+            'slogan' => $brand['tagline'],
             'logo' => asset($brand['logo']['mark']),
             'sameAs' => array_values(array_filter($brand['social'], fn ($u) => $u && $u !== '#')),
         ];
@@ -87,6 +89,8 @@ class Seo
             '@id' => url('/').'#website',
             'url' => url('/'),
             'name' => $brand['name'],
+            'description' => config('seo.default_description'),
+            'inLanguage' => str_replace('_', '-', config('seo.locale')),
             'publisher' => ['@id' => url('/').'#organization'],
         ]];
 

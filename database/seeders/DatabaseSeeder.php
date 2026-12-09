@@ -47,7 +47,7 @@ class DatabaseSeeder extends Seeder
                 $study->media()->create([
                     'type' => 'image',
                     'path' => "assets/images/portfolio/{$study->slug}-gallery-{$i}.webp",
-                    'alt' => "{$study->client_name} concept campaign visual {$i}",
+                    'alt' => "{$study->client_name} concept project: social media content example {$i} of 4",
                     'sort_order' => $i,
                 ]);
             }

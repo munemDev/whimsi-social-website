@@ -15,7 +15,7 @@ class ServiceController extends Controller
     {
         $seo->set([
             'title' => 'Social Media Marketing Services',
-            'description' => 'Social media strategy, organic social, management, community, content creation, influencer marketing and paid social, individually or as one program.',
+            'description' => 'Explore '.config('brand.name').'’s social media marketing services: strategy, organic social, management, community, content, influencer and paid social, solo or combined.',
             'breadcrumbs' => [['label' => 'Home', 'url' => route('home')], ['label' => 'Services', 'url' => route('services.index')]],
         ]);
 

@@ -6,7 +6,7 @@
                 <x-eyebrow tone="brand" data-reveal>{{ $block['eyebrow'] }}</x-eyebrow>
                 <h2 class="display" data-reveal>{{ $block['title'] }}</h2>
             </div>
-            <span class="pill-link pill-link--static">Scroll for more work <x-icon name="arrow-right" size="18" /></span>
+            <span class="pill-link pill-link--static">Scroll for more projects <x-icon name="arrow-right" size="18" /></span>
         </div>
     </div>
     <div class="carousel" data-carousel>
@@ -22,9 +22,9 @@
         </div>
     </div>
     <div class="center-cta center-cta--row">
-        <x-button :href="route('work.index')" variant="secondary">See more work</x-button>
-        @if ($nextService && $nextService->isNot($service))<x-button :href="route('services.show', $nextService)" variant="secondary">See the next service</x-button>@endif
-        <x-button href="#get-started" variant="accent">Talk to us</x-button>
+        <x-button :href="route('work.index')" variant="secondary">Browse all projects</x-button>
+        @if ($nextService && $nextService->isNot($service))<x-button :href="route('services.show', $nextService)" variant="secondary">Next service, please</x-button>@endif
+        <x-button href="#get-started" variant="accent">Start a conversation</x-button>
     </div>
 </section>
 @endif

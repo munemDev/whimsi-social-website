@@ -64,16 +64,16 @@
     --section-y: clamp(64px, 4rem + 3.5vw, 120px);
 
     /* Shape */
-    --radius-sm: 10px;
-    --radius: 20px;
-    --radius-lg: 28px;
-    --radius-pill: 999px;
+    --radius-sm: 6px;
+    --radius: 12px;
+    --radius-lg: 18px;
+    --radius-pill: 8px; /* buttons, chips, tabs: squared-off, not pills */
     --border-w: 3px;
 
     /* Hard offset shadows (signature treatment) */
     --shadow-sm: 3px 3px 0 var(--c-ink);
-    --shadow: 5px 5px 0 var(--c-ink);
-    --shadow-lg: 8px 8px 0 var(--c-ink);
+    --shadow: 4px 4px 0 var(--c-ink);
+    --shadow-lg: 6px 6px 0 var(--c-ink);
     --tshadow: 4px 4px 0 var(--c-ink);
     --tshadow-lg: 6px 6px 0 var(--c-ink);
 

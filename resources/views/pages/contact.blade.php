@@ -12,9 +12,9 @@
 <section class="contact-hero section section--primary" id="get-started">
     <div class="container cta-block__grid">
         <div class="cta-block__copy">
-            <x-eyebrow tone="accent">Contact</x-eyebrow>
-            <h1 class="display display--shadow">Let’s build your community</h1>
-            <p>Tell us a little about your brand and where you want to go. Every field marked with an asterisk is required.</p>
+            <x-eyebrow tone="accent">Contact Whimsi Social</x-eyebrow>
+            <h1 class="display display--shadow">Let’s talk about your socials</h1>
+            <p>Tell us a little about your brand, your audience and what you want social media to do for you. Fields marked with an asterisk are required.</p>
             <x-contact-cards class="contact-hero__cards" />
         </div>
         <x-contact-form id="contact-form" />

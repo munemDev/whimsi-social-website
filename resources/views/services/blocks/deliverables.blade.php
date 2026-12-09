@@ -7,7 +7,7 @@
             @foreach ($block['cards'] as $card)
                 <li class="deliv-card" tabindex="0" data-reveal>
                     <h3>{{ $card['title'] }}</h3>
-                    <x-media class="deliv-card__art" :src="$card['image']" width="800" height="600" alt="" />
+                    <x-media class="deliv-card__art" :src="$card['image']" width="800" height="600" :alt="$card['title'].' illustration'" />
                     <p class="deliv-card__body">{{ $card['body'] }}</p>
                 </li>
             @endforeach

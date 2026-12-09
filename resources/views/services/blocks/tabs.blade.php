@@ -15,7 +15,7 @@
                     <h3>{{ $tab['title'] }}</h3>
                     <p>{{ $tab['body'] }}</p>
                 </div>
-                <div class="blk-tabs__art"><x-media :src="$tab['image']" width="1000" height="760" alt="" /></div>
+                <div class="blk-tabs__art"><x-media :src="$tab['image']" width="1000" height="760" :alt="$tab['title'].': '.$block['title']" /></div>
             </div>
         @endforeach
     </div>

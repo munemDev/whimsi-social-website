@@ -20,10 +20,10 @@
                 <li>
                     <a href="{{ route('services.show', $svc) }}" class="svc-card" data-reveal>
                         <h2 class="svc-card__title">{{ $svc->nav_title }}</h2>
-                        <span class="svc-card__art"><x-media :src="$svc->card_image" width="800" height="1015" :alt="''" /></span>
+                        <span class="svc-card__art"><x-media :src="$svc->card_image" width="800" height="1015" :alt="$svc->nav_title.' service illustration'" /></span>
                         <span class="svc-card__reveal">
                             <span>{{ str($svc->summary)->before("\n") }}</span>
-                            <span class="svc-card__more">Explore <x-icon name="arrow-up-right" size="16" /></span>
+                            <span class="svc-card__more">Take a look <x-icon name="arrow-up-right" size="16" /></span>
                         </span>
                     </a>
                 </li>
@@ -32,7 +32,7 @@
 
         @if ($play->isNotEmpty())
         <div class="play" data-tabs>
-            <x-eyebrow tone="accent" class="center">Where we play</x-eyebrow>
+            <x-eyebrow tone="accent" class="center">Pick your lane</x-eyebrow>
             <div class="play__toggle" role="tablist" aria-label="Organic or paid">
                 @foreach ($play as $i => $svc)
                     <button type="button" role="tab" class="play__tab" id="pt-{{ $i }}" aria-controls="pp-{{ $i }}" aria-selected="{{ $i === 0 ? 'true' : 'false' }}" @if($i) tabindex="-1" @endif data-tab>{{ $svc->category === 'paid' ? 'Paid Social Advertising' : 'Organic Social Media' }}</button>
@@ -42,13 +42,13 @@
                 <div class="play__panel" role="tabpanel" id="pp-{{ $i }}" aria-labelledby="pt-{{ $i }}" data-tab-panel @if($i) hidden @endif>
                     <a href="{{ route('services.show', $svc) }}" class="svc-card svc-card--static">
                         <h2 class="svc-card__title">{{ $svc->nav_title }}</h2>
-                        <span class="svc-card__art"><x-media :src="$svc->card_image" width="800" height="1015" alt="" /></span>
+                        <span class="svc-card__art"><x-media :src="$svc->card_image" width="800" height="1015" :alt="$svc->nav_title.' service illustration'" /></span>
                     </a>
                     <div class="play__copy">
                         <h3>{{ $svc->tagline }}</h3>
                         <p>{{ str($svc->summary)->after("\n\n") }}</p>
                         <ul class="tags" role="list">@foreach ($svc->deliverables ?? [] as $d)<li>{{ $d }}</li>@endforeach</ul>
-                        <x-button :href="route('services.show', $svc)" variant="accent">Explore {{ $svc->nav_title }}</x-button>
+                        <x-button :href="route('services.show', $svc)" variant="accent">Dive into {{ $svc->nav_title }}</x-button>
                     </div>
                 </div>
             @endforeach
@@ -74,6 +74,6 @@
     </div>
 </section>
 
-<x-faq :items="$faqs" title="Questions, answered" tone="tint" />
+<x-faq :items="$faqs" eyebrow="Good questions" title="Social media services FAQ" tone="tint" />
 <x-cta-section tone="deep" />
 @endsection

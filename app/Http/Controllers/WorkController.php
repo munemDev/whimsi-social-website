@@ -12,8 +12,8 @@ class WorkController extends Controller
     public function index(Seo $seo): View
     {
         $seo->set([
-            'title' => 'Our Work',
-            'description' => 'Community-driven social programs, explained: the challenge, the thinking and the work behind each project.',
+            'title' => 'Social Media Case Studies & Projects',
+            'description' => 'See how '.config('brand.name').' approaches social media programs: the challenge, the strategy and the content behind each of our community-building concept projects.',
             'breadcrumbs' => [['label' => 'Home', 'url' => route('home')], ['label' => 'Work', 'url' => route('work.index')]],
         ]);
 

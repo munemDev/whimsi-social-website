@@ -19,9 +19,9 @@ return [
 
     'title_separator' => ' | ',
 
-    'default_title' => 'Community-First Social Media Agency',
+    'default_title' => 'Social Media Agency for Community Growth',
 
-    'default_description' => 'A community-first social media agency. Strategy, content, community management, influencer and paid social for brands that want to belong in their audience’s feed.',
+    'default_description' => 'Whimsi Social is a social media agency that helps brands grow loyal online communities through strategy, content, community care, creators and paid social.',
 
     'default_image' => 'assets/images/social/og-default.png',
 

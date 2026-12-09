@@ -5,11 +5,11 @@
 | Editable site copy (homepage + global blocks)
 |--------------------------------------------------------------------------
 |
-| All copy is original. Lengths intentionally mirror the reference layout so
-| the typographic composition holds. Items with 'placeholder' => true are
-| development samples: they show a "Placeholder" badge locally and are
-| hidden when brand.show_placeholders is false. Replace them with verified,
-| approved information before launch.
+| All copy is original Whimsi Social copy, written in-house. Lengths roughly
+| follow the layout so the typographic composition holds. Items with
+| 'placeholder' => true are development samples: they show a "Placeholder"
+| badge locally and are hidden when brand.show_placeholders is false.
+| Replace them with verified, approved information before launch.
 |
 */
 
@@ -17,35 +17,35 @@ return [
 
     'nav' => [
         ['label' => 'Social Media Services', 'route' => 'services.index', 'dropdown' => true],
-        ['label' => 'The Work', 'route' => 'work.index'],
-        ['label' => 'The Collective', 'route' => 'about'],
+        ['label' => 'Our Work', 'route' => 'work.index'],
+        ['label' => 'Meet Whimsi', 'route' => 'about'],
         ['label' => 'Contact', 'route' => 'contact'],
     ],
-    'nav_cta' => 'Book a Consultation',
+    'nav_cta' => 'Start a Conversation',
 
     'home' => [
         'hero' => [
-            'title' => 'The Social-First Agency That Builds Communities',
-            'kicker' => 'We make brands worth following. Your people make them worth talking about.',
-            'keyword_lead' => 'Social is',
+            'title' => 'Social Media That Turns Followers Into Fan Clubs',
+            'kicker' => 'Clever ideas, real conversations and a fan base that keeps coming back for more.',
+            'keyword_lead' => 'Make it',
             'keywords' => [
-                'Creative', 'Connected', 'Strategic', 'Relevant', 'Engaging', 'Authentic',
-                'Social-first', 'Impactful', 'Timely', 'Human', 'Playful', 'Always-on', 'Yours',
+                'Clever', 'Shareable', 'Curious', 'Bold', 'Useful', 'Joyful', 'Native',
+                'Timely', 'Human', 'Memorable', 'Snackable', 'Talkable', 'Yours',
             ],
-            'primary_cta' => 'Book a Consult',
-            'secondary_cta' => 'See the Work',
-            'socials_label' => 'Find us on',
+            'primary_cta' => 'Let’s Talk Socials',
+            'secondary_cta' => 'Peek at Our Projects',
+            'socials_label' => 'Say hi on',
         ],
 
         'intro' => [
-            'left' => 'You want a social partner that does it all. Sharp strategy that keeps pace with culture, platforms and an algorithm that changes its mind every week. Native content made for each feed, a team that spots the moment while it is still a moment, paid campaigns that actually earn their budget, and creator partnerships that feel natural instead of bought. Experience across consumer, B2B, food, retail and beyond.',
-            'right' => 'That is the brief. But what does your brand really need? A team that treats community and connection as the strategy, not the afterthought. We bring the thinking, the ideas and the execution that turn a broadcast into a conversation, and we help you find the circles where your brand is wanted, then show up like you belong there.',
-            'tagline_1' => 'Content that sparks conversation.',
-            'tagline_2' => 'Conversation that builds brands.',
+            'left' => 'Picture the dream social partner. Someone who reads the room before posting in it, shapes content for each platform instead of stretching one asset across five, jumps on a moment while it still matters, backs proven ideas with paid budget and introduces you to creators your audience already trusts. Across consumer, B2B, food, retail and beyond, that is the job description we wrote for ourselves.',
+            'right' => 'Here is the twist: none of it works unless people care. So we start with them. We find the corners of the internet where your future fans already gather, learn what lights them up, then help your brand arrive with something worth adding to the chat. Posts turn into replies. Replies turn into regulars. Regulars turn into your loudest advocates.',
+            'tagline_1' => 'Followers are nice.',
+            'tagline_2' => 'Fans are nicer.',
         ],
 
         'logos' => [
-            'label' => 'Brands we have partnered with',
+            'label' => 'Teams we have teamed up with',
             // Replace with approved client logos only (SVG/PNG in public/assets/images/brands/).
             'items' => [
                 ['name' => 'Northwind (sample client)', 'file' => 'assets/images/brands/client-01.svg', 'placeholder' => true],
@@ -60,15 +60,15 @@ return [
         ],
 
         'belief' => [
-            'eyebrow' => 'What drives us',
-            'title_lead' => 'The social agency that actually',
-            'title_highlight' => 'listens',
-            'lede_html' => 'Quit renting attention and start <em>earning</em> it.',
+            'eyebrow' => 'The Whimsi way',
+            'title_lead' => 'Brands worth adding to the',
+            'title_highlight' => 'group chat',
+            'lede_html' => 'Going viral once? Cute. Getting <em>invited back</em> every week? That is the goal.',
             'body' => [
-                'Growing a brand on social means growing a community around it. Platforms and formats matter, but the real work is human: finding the people who already care, joining their conversations, learning what they value and giving them reasons to come back. Treat your audience like people rather than impressions and they return the favour with loyalty, feedback and the kind of word of mouth that outlasts any single viral spike.',
+                'We treat a brand’s social presence like a hangout, not a billboard. The algorithm will keep changing its mind, but people stay remarkably consistent: they follow accounts that make them laugh, teach them something or make them feel seen. So that is the brief, every time. We study the inside jokes, the questions that keep resurfacing and the creators your audience already listens to, then build a presence that earns a spot in their saved folder, their DMs and their real-life recommendations.',
             ],
-            'closer_html' => 'Reach is nice. Belonging is better. Ready to find your people? Then <mark>let’s get social.</mark>',
-            'cta' => 'Meet the Collective',
+            'closer_html' => 'Followers come and go. Fans bring friends. Ready to start a fan club? <mark>Let’s make some noise.</mark>',
+            'cta' => 'Get to Know Us',
         ],
 
         'bento' => [
@@ -81,61 +81,61 @@ return [
                 ['title' => 'Platform Partner', 'label' => 'Recognition placeholder — add verified status', 'placeholder' => true],
             ],
             'quote' => [
-                'text' => '“They didn’t just run our channels. They gave our customers a reason to talk to each other.”',
-                'cta' => 'Read more client stories',
+                'text' => '“Our comment section used to be a complaints desk. Now it is where customers swap tips and tag their friends.”',
+                'cta' => 'Browse the project feed',
                 'placeholder' => true,
             ],
-            'words' => ['B2B', 'DTC', 'CPG', 'IRL', 'FYI', 'LOL', 'GOAT'],
-            'since' => 'Freshening up feeds and building real communities',
+            'words' => ['ICYMI', 'TBH', 'IYKYK', 'POV', 'FOMO', 'IRL', 'DMs'],
+            'since' => 'Making feeds friendlier and fandoms bigger',
         ],
 
         'services' => [
-            'eyebrow' => 'What we do',
-            'title_1' => 'Social first,',
-            'title_2' => 'social always',
-            'body' => 'From the first strategy session to the thousandth reply, we cover every layer of your social presence so your brand shows up with purpose, personality and consistency. Explore what we do and pull us in for one capability or the whole program.',
-            'cta' => 'See All Services',
+            'eyebrow' => 'Our toolkit',
+            'title_1' => 'Built for feeds,',
+            'title_2' => 'fuelled by fans',
+            'body' => 'Strategy, content, community care, creators and paid media: each one sharp on its own and even better as a team. Grab a single capability for a specific goal, or hand us the whole social program and we will run it like it is our own account.',
+            'cta' => 'Browse All Services',
         ],
 
-        'marquee' => ['Strategy', 'Community', 'Content', 'Creators', 'Paid Social', 'Insights', 'Brand Building'],
+        'marquee' => ['Strategy', 'Community', 'Content', 'Creators', 'Paid Social', 'Listening', 'Fan Building'],
 
         'feed' => [
-            'eyebrow' => 'Proof in the post',
-            'title' => 'The Work',
-            'body_1' => 'Plenty of content vanishes the second someone scrolls past it. We make thoughtful work and partnerships that build something that lasts and keeps paying off: a community.',
-            'body_2' => 'Scroll through the projects and see the thinking for yourself.',
-            'swipe' => 'Swipe to explore',
-            'cta' => 'See More Work',
+            'eyebrow' => 'Hot off the grid',
+            'title' => 'Our Work',
+            'body_1' => 'Most posts get about a second of attention before the thumb moves on. We design programs that win the second look, then the follow, then the share, so each piece adds to something bigger than its own lifespan.',
+            'body_2' => 'Flip through a few projects and see the thinking in action.',
+            'swipe' => 'Drag to browse',
+            'cta' => 'View the Full Portfolio',
         ],
 
         'testimonials' => [
-            'eyebrow' => 'Straight from the comments',
-            'title' => 'Client Love',
-            'body' => 'Do not just take it from us. Here is what the teams we work alongside say about building their communities, their brands and their results with us.',
+            'eyebrow' => 'Kind words',
+            'title' => 'Fan Mail',
+            'body' => 'We would rather let our partners do the talking. Here is how the teams we work with describe the communities, content and results we have built together.',
         ],
 
         'help' => [
-            'title' => 'Where to next?',
-            'body' => 'You have scrolled this far. What else can we tell you?',
+            'title' => 'Still scrolling?',
+            'body' => 'We like your style. Pick a path and we will take it from here.',
             'bubbles' => [
-                ['label' => 'I’m ready to talk', 'route' => 'contact', 'side' => 'right', 'tone' => 'dark'],
-                ['label' => 'Show me more of your work', 'route' => 'work.index', 'side' => 'left', 'tone' => 'light'],
-                ['label' => 'Walk me through your services', 'route' => 'services.index', 'side' => 'right', 'tone' => 'dark'],
-                ['label' => 'Who exactly is “the collective”?', 'route' => 'about', 'side' => 'left', 'tone' => 'light'],
+                ['label' => 'Let’s set up a chat', 'route' => 'contact', 'side' => 'right', 'tone' => 'dark'],
+                ['label' => 'Show me the projects', 'route' => 'work.index', 'side' => 'left', 'tone' => 'light'],
+                ['label' => 'What can you do for us?', 'route' => 'services.index', 'side' => 'right', 'tone' => 'dark'],
+                ['label' => 'Who is behind Whimsi?', 'route' => 'about', 'side' => 'left', 'tone' => 'light'],
             ],
         ],
 
         'faq' => [
-            'eyebrow' => 'FAQ',
-            'title' => 'Questions, answered',
+            'eyebrow' => 'Good questions',
+            'title' => 'Things people ask us',
         ],
 
         'contact' => [
-            'eyebrow' => 'Contact',
-            'title_1' => 'Ready to grow a',
-            'title_2' => 'louder',
-            'title_3' => 'community?',
-            'body' => 'Tell us about your brand, what you are aiming for and where social feels stuck right now. We will come back with an honest take on the best place to start.',
+            'eyebrow' => 'Say hello',
+            'title_1' => 'Let’s give your',
+            'title_2' => 'fans',
+            'title_3' => 'somewhere to gather.',
+            'body' => 'Share a little about your brand, the goals on your whiteboard and the part of social that keeps you up at night. We will reply with a straight answer on where we would start, even if that answer is “not with us just yet.”',
         ],
     ],
 
@@ -145,17 +145,17 @@ return [
         'services_heading' => 'Services',
         'company_heading' => 'Company',
         'company_links' => [
-            ['label' => 'About', 'route' => 'about'],
+            ['label' => 'About Whimsi', 'route' => 'about'],
             ['label' => 'Our Work', 'route' => 'work.index'],
             ['label' => 'Contact', 'route' => 'contact'],
         ],
     ],
 
     'cta_block' => [
-        'eyebrow' => 'Get started',
-        'title' => 'Ready to grow a louder community?',
-        'body' => 'Tell us what social needs to change for the business. We will help you decide whether the right first move is a strategy sprint, a focused capability or an always-on partnership.',
-        'hurry' => 'Short on time? Call us at',
+        'eyebrow' => 'Your move',
+        'title' => 'Ready when your feed is.',
+        'body' => 'Drop us a note about where social stands today and where you want it to go. We will suggest the smartest first step, whether that is a quick audit, a single service or a fully managed program.',
+        'hurry' => 'Prefer a voice to a form? Ring us on',
     ],
 
     'form' => [
@@ -167,8 +167,8 @@ return [
             'not-sure' => 'Not sure yet',
         ],
         'consent' => 'By submitting this form you agree to our privacy policy and to being contacted about your inquiry.',
-        'submit' => 'Book a Consultation',
-        'success_title' => 'Message received.',
-        'success_body' => 'Thanks for reaching out. A senior member of the team will read your note and reply within one business day.',
+        'submit' => 'Send My Message',
+        'success_title' => 'Got it, thank you!',
+        'success_body' => 'Your note is in good hands. A senior strategist will read it personally and reply within one business day.',
     ],
 ];
