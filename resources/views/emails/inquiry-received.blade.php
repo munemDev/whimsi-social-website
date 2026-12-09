@@ -20,5 +20,6 @@
 <p style="margin:20px 0 6px;color:#666;">Message</p>
 <p style="margin:0;white-space:pre-line;">{{ $i->message }}</p>
 @endif
-<p style="margin:24px 0 0;font-size:13px;color:#666;">Reply to this email to respond directly. Inquiry #{{ $i->id }}.</p>
+<p style="margin:24px 0 0;"><a href="{{ route('admin.inquiries.show', $i) }}" style="display:inline-block;background:#FFD000;color:#14131A;font-weight:bold;padding:10px 16px;border-radius:8px;text-decoration:none;border:2px solid #14131A;">Open in admin</a></p>
+<p style="margin:16px 0 0;font-size:13px;color:#666;">Reply to this email to respond directly. Inquiry #{{ $i->id }}.</p>
 </x-mail-shell>

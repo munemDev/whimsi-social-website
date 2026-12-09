@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\Admin\AuthController as AdminAuth;
+use App\Http\Controllers\Admin\InquiryController as AdminInquiries;
 use App\Http\Controllers\InquiryController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\ServiceController;
@@ -24,3 +26,23 @@ Route::get('/terms', [PageController::class, 'terms'])->name('terms');
 
 Route::get('/sitemap.xml', [SitemapController::class, 'sitemap'])->name('sitemap');
 Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
+
+/*
+| Admin (private). Accounts are created with: php artisan admin:create you@domain.com
+*/
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::middleware('guest')->group(function () {
+        Route::get('/login', [AdminAuth::class, 'create'])->name('login');
+        Route::post('/login', [AdminAuth::class, 'store'])->middleware('throttle:5,1')->name('login.store');
+    });
+
+    Route::middleware('auth')->group(function () {
+        Route::post('/logout', [AdminAuth::class, 'destroy'])->name('logout');
+        Route::redirect('/', '/admin/inquiries');
+        Route::get('/inquiries/export', [AdminInquiries::class, 'export'])->name('inquiries.export');
+        Route::get('/inquiries', [AdminInquiries::class, 'index'])->name('inquiries.index');
+        Route::get('/inquiries/{inquiry}', [AdminInquiries::class, 'show'])->name('inquiries.show');
+        Route::patch('/inquiries/{inquiry}', [AdminInquiries::class, 'update'])->name('inquiries.update');
+        Route::delete('/inquiries/{inquiry}', [AdminInquiries::class, 'destroy'])->name('inquiries.destroy');
+    });
+});

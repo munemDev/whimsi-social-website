@@ -5,7 +5,7 @@
 .site-header.is-scrolled { box-shadow: none; }
 .site-header__inner { display: flex; align-items: center; gap: 24px; min-height: var(--header-h); }
 .site-header__logo { flex: 0 0 auto; display: block; }
-.logo--primary { width: clamp(84px, 6rem + 3vw, 140px); height: auto; }
+.logo--primary { width: clamp(150px, 8rem + 4vw, 210px); height: auto; }
 .nav { margin-left: auto; }
 .nav__list { display: flex; align-items: center; gap: clamp(20px, 3vw, 45px); }
 .nav__item { position: relative; display: flex; align-items: center; gap: 4px; }
@@ -65,7 +65,7 @@ body.menu-open { overflow: hidden; }
 .site-footer__shout { font: 800 var(--fs-shout)/.88 var(--ff-display); letter-spacing: var(--ls-display); text-transform: uppercase; padding-bottom: clamp(40px, 4vw, 60px); border-bottom: 1px solid color-mix(in srgb, var(--c-white) 22%, transparent); }
 .site-footer__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding-block: clamp(40px, 4vw, 56px); border-bottom: 1px solid color-mix(in srgb, var(--c-white) 22%, transparent); }
 .site-footer__brand p { margin: 28px 0; max-width: 400px; }
-.logo--alternate { width: 160px; height: auto; }
+.logo--alternate { width: 190px; height: auto; }
 .site-footer__heading { font: 700 var(--fs-eyebrow) var(--ff-body); letter-spacing: var(--ls-eyebrow); text-transform: uppercase; color: var(--c-accent); margin-bottom: 26px; }
 .site-footer__links { display: grid; gap: 10px; }
 .site-footer__links a { text-decoration: none; font-size: 1.0625rem; transition: color var(--dur); }

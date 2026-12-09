@@ -31,7 +31,7 @@ class SitemapController extends Controller
     public function robots(): Response
     {
         // Crawlers may fetch every public page so they can SEE the noindex directive.
-        $lines = ['User-agent: *', 'Disallow: /up', 'Allow: /'];
+        $lines = ['User-agent: *', 'Disallow: /up', 'Disallow: /admin', 'Allow: /'];
 
         if (config('seo.indexing_enabled')) {
             $lines[] = '';
