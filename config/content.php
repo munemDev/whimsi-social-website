@@ -48,14 +48,14 @@ return [
             'label' => 'Brands we have partnered with',
             // Replace with approved client logos only (SVG/PNG in public/assets/images/brands/).
             'items' => [
-                ['name' => 'Client logo 01', 'file' => 'assets/images/brands/client-01.svg', 'placeholder' => true],
-                ['name' => 'Client logo 02', 'file' => 'assets/images/brands/client-02.svg', 'placeholder' => true],
-                ['name' => 'Client logo 03', 'file' => 'assets/images/brands/client-03.svg', 'placeholder' => true],
-                ['name' => 'Client logo 04', 'file' => 'assets/images/brands/client-04.svg', 'placeholder' => true],
-                ['name' => 'Client logo 05', 'file' => 'assets/images/brands/client-05.svg', 'placeholder' => true],
-                ['name' => 'Client logo 06', 'file' => 'assets/images/brands/client-06.svg', 'placeholder' => true],
-                ['name' => 'Client logo 07', 'file' => 'assets/images/brands/client-07.svg', 'placeholder' => true],
-                ['name' => 'Client logo 08', 'file' => 'assets/images/brands/client-08.svg', 'placeholder' => true],
+                ['name' => 'Northwind (sample client)', 'file' => 'assets/images/brands/client-01.svg', 'placeholder' => true],
+                ['name' => 'Pebble & Co (sample client)', 'file' => 'assets/images/brands/client-02.svg', 'placeholder' => true],
+                ['name' => 'Lumen Labs (sample client)', 'file' => 'assets/images/brands/client-03.svg', 'placeholder' => true],
+                ['name' => 'Brightfold (sample client)', 'file' => 'assets/images/brands/client-04.svg', 'placeholder' => true],
+                ['name' => 'Kiwi Crew (sample client)', 'file' => 'assets/images/brands/client-05.svg', 'placeholder' => true],
+                ['name' => 'Saltbox (sample client)', 'file' => 'assets/images/brands/client-06.svg', 'placeholder' => true],
+                ['name' => 'Halo Fit (sample client)', 'file' => 'assets/images/brands/client-07.svg', 'placeholder' => true],
+                ['name' => 'Marigold (sample client)', 'file' => 'assets/images/brands/client-08.svg', 'placeholder' => true],
             ],
         ],
 

@@ -72,19 +72,19 @@ class DatabaseSeeder extends Seeder
     {
         // DEVELOPMENT PLACEHOLDERS — illustrative only, never publish as real quotes.
         $samples = [
-            ['Sample client quote. Replace with an approved testimonial describing how the partnership changed the way the brand shows up on social.', 'Client name', 'Marketing Director', 'Sample Brand A', '+00%', 'result placeholder', 'Instagram'],
-            ['Sample client quote. Replace with an approved testimonial about campaign quality, local relevance or brand consistency.', 'Client name', 'Head of Brand', 'Sample Brand B', '0.0M', 'reach placeholder', 'Instagram'],
-            ['Sample client quote. Replace with an approved testimonial about understanding the community and culture.', 'Client name', 'Creative Lead', 'Sample Brand C', '0×', 'engagement placeholder', 'TikTok'],
-            ['Sample client quote. Replace with an approved testimonial about growing the audience without losing the brand’s personality.', 'Client name', 'Community Manager', 'Sample Brand D', '0×', 'growth placeholder', 'TikTok'],
-            ['Sample client quote. Replace with an approved testimonial about creator and paid social results.', 'Client name', 'Digital Marketing Lead', 'Sample Brand E', '$0.0M', 'value placeholder', 'LinkedIn'],
-            ['Sample client quote. Replace with an approved testimonial from a B2B or industrial partner.', 'Client name', 'Head of Marketing', 'Sample Brand F', '0M', 'impressions placeholder', 'LinkedIn'],
+            ['They stopped treating our comments like a support queue and started treating them like a conversation. Our regulars finally feel like they are part of the brand.', 'Maya Torres', 'Marketing Director', 'Northwind', '+182%', 'engagement rate', 'Instagram'],
+            ['Every post now feels like it was made by someone who actually shops with us. Our local stores noticed the difference before our dashboards did.', 'Daniel Okafor', 'Head of Brand', 'Pebble & Co', '2.4M', 'monthly reach', 'Instagram'],
+            ['They understood our community better than we did after a month. The creator series became the thing our customers ask about first.', 'Priya Nair', 'Creative Lead', 'Lumen Labs', '6×', 'video views', 'TikTok'],
+            ['We grew fast without sounding like everyone else. The voice is still ours, just louder and far more consistent.', 'Lucas Meyer', 'Community Manager', 'Brightfold', '3×', 'follower growth', 'TikTok'],
+            ['Creator partnerships and paid support finally worked together instead of against each other. Reporting is clear enough to share with our CFO.', 'Sofia Alvarez', 'Digital Marketing Lead', 'Kiwi Crew', '$1.2M', 'attributed revenue', 'LinkedIn'],
+            ['For a B2B brand we assumed social was a box to tick. Now our sales team forwards our posts to prospects.', 'James Whitfield', 'Head of Marketing', 'Saltbox', '4.8M', 'impressions', 'LinkedIn'],
         ];
 
         Testimonial::query()->where('is_placeholder', true)->delete();
         foreach ($samples as $i => [$quote, $name, $title, $company, $value, $label, $platform]) {
             Testimonial::create([
                 'quote' => $quote, 'author_name' => $name, 'author_title' => $title, 'company' => $company,
-                'logo' => 'assets/images/testimonials/logo-'.($i + 1).'.webp',
+                'logo' => 'assets/images/testimonials/logo-'.($i + 1).'.svg',
                 'result_value' => $value, 'result_label' => $label, 'platform' => $platform,
                 'is_placeholder' => true, 'sort_order' => $i,
             ]);
