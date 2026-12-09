@@ -105,10 +105,17 @@ class DatabaseSeeder extends Seeder
     {
         // DEVELOPMENT PLACEHOLDERS — real team members must be supplied by the owner.
         TeamMember::query()->where('is_placeholder', true)->delete();
-        $roles = ['Founder & CEO', 'Chief Operating Officer', 'Head of Strategy', 'Creative Director', 'Account Director', 'Community Lead'];
-        foreach ($roles as $i => $role) {
+        $members = [
+            ['Alex Rivers', 'Founder & CEO'],
+            ['Sam Carter', 'Chief Operating Officer'],
+            ['Jordan Lee', 'Head of Strategy'],
+            ['Morgan Hayes', 'Creative Director'],
+            ['Riley Brooks', 'Account Director'],
+            ['Casey Quinn', 'Community Lead'],
+        ];
+        foreach ($members as $i => [$name, $role]) {
             TeamMember::create([
-                'name' => 'Team member '.($i + 1),
+                'name' => $name,
                 'role' => $role,
                 'photo' => 'assets/images/team/team-'.($i + 1).'.webp',
                 'is_placeholder' => true,

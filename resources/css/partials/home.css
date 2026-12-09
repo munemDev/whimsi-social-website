@@ -166,11 +166,12 @@
     font: 800 clamp(1.25rem, 1.05rem + .6vw, 1.625rem)/1.05 var(--ff-display); text-transform: uppercase; letter-spacing: var(--ls-display);
     box-shadow: var(--shadow-lg); transition: transform var(--dur) var(--ease-out), box-shadow var(--dur) var(--ease-out);
 }
-.bubble::after { content: ''; position: absolute; bottom: -22px; width: 44px; height: 26px; background: inherit; filter: drop-shadow(0 3px 6px color-mix(in srgb, var(--c-primary-deep) 10%, transparent)); }
-.bubble--right::after { right: 0; clip-path: polygon(0 0, 100% 0, 100% 100%); }
-.bubble--left::after { left: 0; clip-path: polygon(0 0, 100% 0, 0 100%); }
+.bubble::after { content: ''; position: absolute; bottom: -12px; width: 26px; height: 26px; background: inherit; transform: rotate(45deg); border-radius: 6px; z-index: -1; }
+.bubble--left::after { left: 14px; }
+.bubble--right::after { right: 14px; }
 .bubble--dark { background: var(--c-primary); color: var(--c-white); }
 .bubble--light { background: var(--c-tint-1); color: var(--c-primary-deep); border: var(--border-w) solid var(--c-primary-deep); }
+.bubble--light::after { border: var(--border-w) solid var(--c-primary-deep); }
 .bubble:hover { transform: translate(-3px, -3px); box-shadow: var(--shadow-lg); }
 .bubble .icon { flex-shrink: 0; transition: transform var(--dur) var(--ease-out); }
 .bubble:hover .icon { transform: translateX(4px); }
