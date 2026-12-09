@@ -7,7 +7,7 @@
 |
 | Every brand-level value lives here. The palette below is a temporary
 | development palette that keeps the reference design's contrast and
-| section rhythm (deep violet / navy / acid accent / lilac tints). Change
+| section rhythm (royal blue / navy / yellow accent / light-blue tints). Change
 | the hex values here (or via .env) and the whole site recolours — no
 | Blade or CSS component edits required. See docs/design-tokens.md.
 |
@@ -35,16 +35,16 @@ return [
     | These are emitted as CSS custom properties in the <head>.
     */
     'colors' => [
-        'primary' => env('BRAND_COLOR_PRIMARY', '#413C92'),        // main section background
-        'primary-deep' => env('BRAND_COLOR_PRIMARY_DEEP', '#292872'), // darker sections, footer
-        'primary-mid' => env('BRAND_COLOR_PRIMARY_MID', '#5B4DAB'),
-        'primary-soft' => env('BRAND_COLOR_PRIMARY_SOFT', '#897BD8'),
-        'secondary' => env('BRAND_COLOR_SECONDARY', '#A699EF'),    // secondary buttons, tint cards
-        'tint-1' => env('BRAND_COLOR_TINT_1', '#C2B9F4'),
-        'tint-2' => env('BRAND_COLOR_TINT_2', '#D7D1FA'),
-        'tint-3' => env('BRAND_COLOR_TINT_3', '#E4DFFF'),          // light section background
-        'accent' => env('BRAND_COLOR_ACCENT', '#90EA00'),          // primary CTA
-        'highlight' => env('BRAND_COLOR_HIGHLIGHT', '#F0FF3D'),    // logo strip band
+        'primary' => env('BRAND_COLOR_PRIMARY', '#1D4ED8'),        // main section background
+        'primary-deep' => env('BRAND_COLOR_PRIMARY_DEEP', '#0B2265'), // darker sections, footer
+        'primary-mid' => env('BRAND_COLOR_PRIMARY_MID', '#2B63E6'),
+        'primary-soft' => env('BRAND_COLOR_PRIMARY_SOFT', '#6F96F0'),
+        'secondary' => env('BRAND_COLOR_SECONDARY', '#9DB9F6'),    // secondary buttons, tint cards
+        'tint-1' => env('BRAND_COLOR_TINT_1', '#BFD2FA'),
+        'tint-2' => env('BRAND_COLOR_TINT_2', '#D6E3FC'),
+        'tint-3' => env('BRAND_COLOR_TINT_3', '#E7EFFF'),          // light section background
+        'accent' => env('BRAND_COLOR_ACCENT', '#FFD000'),          // primary CTA
+        'highlight' => env('BRAND_COLOR_HIGHLIGHT', '#FFF27A'),    // logo strip band
         'ink' => env('BRAND_COLOR_INK', '#1D1B1C'),                // text + hard shadows
         'paper' => env('BRAND_COLOR_PAPER', '#F4F4F4'),
         'white' => '#FFFFFF',

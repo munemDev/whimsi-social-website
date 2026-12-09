@@ -3,7 +3,7 @@
   <g transform="rotate(-7 150 96)">
     <path d="M30 40 L268 22 Q280 21 281 33 L288 142 Q289 154 277 155 L40 172 Q28 173 27 161 L19 54 Q18 41 30 40Z" fill="#1D1B1C" transform="translate(9 9)"/>
     <path d="M30 40 L268 22 Q280 21 281 33 L288 142 Q289 154 277 155 L40 172 Q28 173 27 161 L19 54 Q18 41 30 40Z" fill="#FFFFFF" stroke="#1D1B1C" stroke-width="5"/>
-    <text x="152" y="95" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-style="italic" font-size="58" letter-spacing="-2" fill="#413C92">WHIMSI</text>
+    <text x="152" y="95" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-style="italic" font-size="58" letter-spacing="-2" fill="#1D4ED8">WHIMSI</text>
     <text x="152" y="148" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-style="italic" font-size="50" letter-spacing="-1" fill="#1D1B1C">SOCIAL</text>
   </g>
 </svg>

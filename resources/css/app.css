@@ -1,6 +1,6 @@
 /* Fonts: OFL-licensed, self-hosted via @fontsource (never from the reference site). */
-@import '@fontsource-variable/bricolage-grotesque/index.css';
-@import '@fontsource-variable/red-hat-display/index.css';
+@import '@fontsource-variable/syne/index.css';
+@import '@fontsource-variable/hanken-grotesk/index.css';
 
 @import './partials/tokens.css';
 @import './partials/base.css';

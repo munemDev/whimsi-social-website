@@ -6,16 +6,16 @@
    ========================================================================== */
 :root {
     /* Semantic colour tokens */
-    --c-primary: var(--brand-primary, #413C92);
-    --c-primary-deep: var(--brand-primary-deep, #292872);
-    --c-primary-mid: var(--brand-primary-mid, #5B4DAB);
-    --c-primary-soft: var(--brand-primary-soft, #897BD8);
-    --c-secondary: var(--brand-secondary, #A699EF);
-    --c-tint-1: var(--brand-tint-1, #C2B9F4);
-    --c-tint-2: var(--brand-tint-2, #D7D1FA);
-    --c-tint-3: var(--brand-tint-3, #E4DFFF);
-    --c-accent: var(--brand-accent, #90EA00);
-    --c-highlight: var(--brand-highlight, #F0FF3D);
+    --c-primary: var(--brand-primary, #1D4ED8);
+    --c-primary-deep: var(--brand-primary-deep, #0B2265);
+    --c-primary-mid: var(--brand-primary-mid, #2B63E6);
+    --c-primary-soft: var(--brand-primary-soft, #6F96F0);
+    --c-secondary: var(--brand-secondary, #9DB9F6);
+    --c-tint-1: var(--brand-tint-1, #BFD2FA);
+    --c-tint-2: var(--brand-tint-2, #D6E3FC);
+    --c-tint-3: var(--brand-tint-3, #E7EFFF);
+    --c-accent: var(--brand-accent, #FFD000);
+    --c-highlight: var(--brand-highlight, #FFF27A);
     --c-ink: var(--brand-ink, #1D1B1C);
     --c-paper: var(--brand-paper, #F4F4F4);
     --c-white: var(--brand-white, #FFFFFF);
@@ -33,8 +33,8 @@
     --c-focus: var(--c-accent);
 
     /* Typography */
-    --ff-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', 'Arial Narrow', sans-serif;
-    --ff-body: 'Red Hat Display Variable', 'Red Hat Display', system-ui, sans-serif;
+    --ff-display: 'Syne Variable', 'Syne', 'Arial Narrow', sans-serif;
+    --ff-body: 'Hanken Grotesk Variable', 'Hanken Grotesk', system-ui, sans-serif;
 
     --fs-body: 1rem;                                            /* 16 */
     --fs-body-lg: clamp(1.0625rem, 1rem + .3vw, 1.25rem);       /* 17–20 */
@@ -43,12 +43,12 @@
     --fs-h4: clamp(1.25rem, 1.1rem + .5vw, 1.5625rem);          /* 20–25 */
     --fs-h3: clamp(1.375rem, 1.05rem + 1.1vw, 1.953rem);        /* 22–31 */
     --fs-h2-sm: clamp(1.75rem, 1.2rem + 1.9vw, 2.44rem);        /* 28–39 */
-    --fs-h1-hero: clamp(2rem, 1.25rem + 2.5vw, 3.05rem);        /* 32–49 */
+    --fs-h1-hero: clamp(1.75rem, 1.1rem + 2.1vw, 2.6rem);        /* 32–49 */
     --fs-metric: clamp(2.25rem, 1.55rem + 2vw, 2.88rem);        /* 36–46 */
-    --fs-display: clamp(2.5rem, 1.35rem + 4.4vw, 5.3125rem);    /* 40–85 */
-    --fs-mega: clamp(2.75rem, 1.3rem + 5vw, 5.625rem);          /* 44–90 */
-    --fs-stat: clamp(3.5rem, 2rem + 5vw, 6.25rem);              /* 56–100 */
-    --fs-shout: clamp(3.5rem, 1.6rem + 7vw, 8rem);              /* 56–128 */
+    --fs-display: clamp(2.1rem, 1.2rem + 3.4vw, 4.25rem);    /* 40–85 */
+    --fs-mega: clamp(2.2rem, 1.1rem + 3.9vw, 4.4rem);          /* 44–90 */
+    --fs-stat: clamp(2.6rem, 1.5rem + 3.6vw, 4.5rem);              /* 56–100 */
+    --fs-shout: clamp(2.8rem, 1.3rem + 5.6vw, 6.4rem);              /* 56–128 */
 
     --ls-display: -.04em;
     --ls-eyebrow: .15em;
