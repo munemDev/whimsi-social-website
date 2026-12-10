@@ -5,14 +5,6 @@
 
     RewriteEngine On
 
-    # Compress text assets (HTML, CSS, JS, SVG, fonts)
-    <IfModule mod_deflate.c>
-        AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
-        AddOutputFilterByType DEFLATE application/javascript application/x-javascript text/javascript
-        AddOutputFilterByType DEFLATE application/json application/xml image/svg+xml
-        AddOutputFilterByType DEFLATE font/woff font/woff2 application/font-woff2
-    </IfModule>
-
     # Long cache for fingerprinted/static assets
     <IfModule mod_expires.c>
         ExpiresActive On
